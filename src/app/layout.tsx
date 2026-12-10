@@ -87,7 +87,7 @@ export const metadata: Metadata = {
     shortcut: faviconUrl ?? '/icon.webp',
   },
   openGraph: {
-    type: 'profile',
+    type: 'website',
     locale: seo?.locale ?? 'en_US',
     url: '/',
     title,
