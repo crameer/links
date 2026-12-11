@@ -4,7 +4,7 @@ import ShareRedirect from './ShareRedirect'
 const shareTitle = 'Craameer | Redes y directos'
 const shareDescription =
   'Gaming, coches, JDM y racing. Encuentra todos los canales y directos de Craameer.'
-const shareImage = 'https://links-crameer.vercel.app/og-image?v=7'
+const shareImage = 'https://links-crameer.vercel.app/og-image?v=8'
 
 export const metadata: Metadata = {
   title: shareTitle,
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
         url: shareImage,
         width: 1200,
         height: 630,
-        type: 'image/jpeg',
+        type: 'image/png',
         alt: 'Craameer - Gaming, coches, JDM y racing',
       },
     ],
