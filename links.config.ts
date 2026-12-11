@@ -92,7 +92,7 @@ const config: LinksConfig = {
     title: 'Craameer | Redes y directos',
     description: 'Encuentra todos los canales y redes de Craameer: gaming, coches, JDM y directos.',
     canonicalUrl: 'https://links-crameer.vercel.app/',
-    ogImage: 'https://links-crameer.vercel.app/og.webp?v=9',
+    ogImage: 'https://links-crameer.vercel.app/og-image',
     twitterHandle: '@Cr4meer',
     keywords: ['Craameer', 'gaming', 'coches', 'JDM', 'racing', 'YouTube', 'Twitch', 'Kick'],
     locale: 'es_ES',
