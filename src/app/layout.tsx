@@ -93,7 +93,7 @@ export const metadata: Metadata = {
     title,
     description,
     siteName: title,
-    ...(ogImage ? { images: [{ url: ogImage, width: 1200, height: 630, type: 'image/png', alt: title }] } : {}),
+    ...(ogImage ? { images: [{ url: ogImage, width: 400, height: 225, type: 'image/jpeg', alt: title }] } : {}),
   },
   twitter: {
     card: 'summary_large_image',
