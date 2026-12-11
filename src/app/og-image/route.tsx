@@ -6,7 +6,7 @@ export const contentType = 'image/png'
 export const size = { width: 1200, height: 630 }
 
 export async function GET() {
-  return new ImageResponse(
+  const image = new ImageResponse(
     (
       <div
         style={{
@@ -39,4 +39,15 @@ export async function GET() {
     ) as unknown as ReactElement,
     { ...size },
   )
+
+  // Social crawlers must be allowed to index and fetch this preview image.
+  return new Response(image.body, {
+    status: image.status,
+    headers: {
+      'Content-Type': 'image/png',
+      'Content-Length': image.headers.get('content-length') ?? '',
+      'Cache-Control': 'public, max-age=86400, s-maxage=86400, stale-while-revalidate=604800',
+      'X-Robots-Tag': 'all',
+    },
+  })
 }
