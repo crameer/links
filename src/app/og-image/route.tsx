@@ -45,7 +45,6 @@ export async function GET() {
     status: image.status,
     headers: {
       'Content-Type': 'image/png',
-      'Content-Length': image.headers.get('content-length') ?? '',
       'Cache-Control': 'public, max-age=86400, s-maxage=86400, stale-while-revalidate=604800',
       'X-Robots-Tag': 'all',
     },
