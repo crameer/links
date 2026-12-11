@@ -1,4 +1,5 @@
 import { ImageResponse } from 'next/og'
+import type { ReactElement } from 'react'
 
 export const runtime = 'edge'
 export const contentType = 'image/png'
@@ -35,7 +36,7 @@ export async function GET() {
         </div>
         <div style={{ position: 'absolute', left: 84, bottom: 38, fontSize: 18, color: '#a78bfa', letterSpacing: 3 }}>LINKS-CRAMEER.VERCEL.APP</div>
       </div>
-    ),
+    ) as unknown as ReactElement,
     { ...size },
   )
 }
