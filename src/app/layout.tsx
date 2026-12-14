@@ -93,14 +93,38 @@ export const metadata: Metadata = {
     title,
     description,
     siteName: title,
-    ...(ogImage ? { images: [{ url: ogImage, width: 1119, height: 630, type: 'image/webp', alt: title }] } : {}),
+    ...(ogImage
+      ? {
+          images: [
+            {
+              url: ogImage,
+              width: 1200,
+              height: 630,
+              type: 'image/webp',
+              alt: 'Craameer | Redes y directos',
+            },
+          ],
+        }
+      : {}),
   },
   twitter: {
     card: 'summary_large_image',
+    site: '@Cr4meer',
     title,
     description,
-    creator: seo?.twitterHandle,
-    ...(ogImage ? { images: [{ url: ogImage, alt: title }] } : {}),
+    creator: '@Cr4meer',
+    ...(ogImage
+      ? {
+          images: [
+            {
+              url: ogImage,
+              width: 1200,
+              height: 630,
+              alt: 'Craameer | Redes y directos',
+            },
+          ],
+        }
+      : {}),
   },
 }
 
