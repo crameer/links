@@ -6,8 +6,22 @@ import config from '../../links.config'
 
 const robots = (): MetadataRoute.Robots => {
   const base = config.seo?.canonicalUrl ?? 'http://localhost:3000'
+
   return {
-    rules: { userAgent: '*', allow: '/' },
+    rules: [
+      {
+        userAgent: '*',
+        allow: '/',
+      },
+      {
+        userAgent: 'Twitterbot',
+        allow: '/',
+      },
+      {
+        userAgent: 'facebookexternalhit',
+        allow: '/',
+      },
+    ],
     sitemap: `${base}/sitemap.xml`,
   }
 }
